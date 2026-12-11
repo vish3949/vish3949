@@ -11,7 +11,7 @@
 ---
 
 ### About Me
-- 🎓 **Computer Science Graduate** — B.Tech in Computer Science & Engineering, **Vellore Institute of Technology (VIT), Vellore** (2026 · CGPA: 8.0/10)
+- 🎓 **Computer Science Graduate** — B.Tech in Computer Science & Engineering, **Vellore Institute of Technology (VIT), Vellore** (2026)
 - 🏆 **Ericsson Edge Academia Global Scholar** — Selected among the **Top 500 out of 16,000** participants worldwide
 - 💻 Building scalable **backend systems, REST APIs, and full-stack applications** with **Python, Java, TypeScript, React, Next.js, Node.js, Express.js, MongoDB, MySQL, and Firebase**
 - ☁️ Exploring **cloud computing, DevOps, and infrastructure** (**Microsoft Azure, AWS, Docker, Kubernetes, Terraform, Linux**)
@@ -20,7 +20,7 @@
 ---
 
 ### Featured Projects
-- **[SpineAlign – IoT Smart Posture Monitoring System](https://vish3949.vercel.app/#projects)** *(Flagship)* — Privacy-focused, camera-free posture monitoring built with **ESP32, 6× VL53L0X distance sensors, DS18B20 temperature sensor, React, TypeScript, Vite, Firebase**, fuzzy logic evaluation, and cumulative fatigue modelling.
+- **SpineAlign – IoT Smart Posture Monitoring System** *(Flagship)* — Privacy-focused, camera-free posture monitoring built with **ESP32, 6× VL53L0X distance sensors, DS18B20 temperature sensor, React, TypeScript, Vite, Firebase**, fuzzy logic evaluation, and cumulative fatigue modelling.
 - **Multi-Tenant MERN Application** — Full-stack Property Management System & real-time chat app using **React, Node.js, Express.js, MongoDB**, and REST APIs.
 - **Smart Flood Prediction and Management** — **Python, Pandas**, weather/rainfall APIs, regression & ARIMA modelling, and **Mapbox** geospatial visualization.
 - **AI-Based Medical Image Enhancement** — **Python** image processing with diffusion models/GANs, **MongoDB**, and **JWT** authentication.
